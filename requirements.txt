@@ -1,0 +1,13 @@
+numpy
+pandas
+scikit-learn
+matplotlib
+tensorflow>=2.10.0
+keras
+shap
+pyyaml
+jupyter
+notebook
+tqdm
+joblib
+pandas-datareader

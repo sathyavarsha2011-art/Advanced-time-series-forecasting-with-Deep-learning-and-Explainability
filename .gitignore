@@ -1,0 +1,7 @@
+__pycache__/
+venv/
+*.pyc
+outputs/
+.env
+*.h5
+assets/figures/

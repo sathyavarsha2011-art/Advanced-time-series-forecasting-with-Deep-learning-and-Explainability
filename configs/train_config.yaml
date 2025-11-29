@@ -1,0 +1,1 @@
+model:\n  type: lstm\ntraining:\n  epochs: 50\n  batch_size: 32\ndata:\n  seq_len: 30\n  horizon: 7\n
